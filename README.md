@@ -17,4 +17,4 @@ This project is an interactive Excel dashboard analyzing global e-commerce sales
 - Slicers
 
 # Dashboard Preview
-![Dashboard](dashboard_preview.png)
+![Dashboard](https://github.com/1shashankmk/Global-ecommerce-dashboard/blob/main/Dashboard_preview.png)
